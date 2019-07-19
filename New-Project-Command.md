@@ -4,7 +4,7 @@
 typical-go new [project_name]
 ```
 
-## How to
+## Process
 
 1. Generate project folder
 2. Generate typical layout (`app`, `cmd`, `config`, `typical`) in project folder
