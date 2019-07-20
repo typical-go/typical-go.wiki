@@ -15,7 +15,7 @@ typical-go new [project_name]
 7. Get all dependencies for `prepare.go` by using `go get ./...`
 8. Run `prepare.go`
 9. Remove `prepare.go` file
-10. Remove all dependencies using `go mod tidy`
+10. Remove all unused dependencies using `go mod tidy`
 
 ## Authors
 
