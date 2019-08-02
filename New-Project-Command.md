@@ -7,14 +7,13 @@ typical-go new [project_name]
 ## Process
 
 1. Generate project folder
-2. Generate typical layout (`app`, `cmd`, `config`, `typical`) in project folder
-3. Generate context meta-data in JSON format 
-4. Generate main function in `cmd/app/main.go` and `cmd/typical-dev-tool/main.go`
-5. Convert context meta-data to typical context in `typical/init.go`
-6. Download `prepare.go` from the respective archetype. 
+2. Download/generate `project.json` in `.typical_install`
+3. Download/generate `archetype.json`in `.typical_install`
+2. Generate project layout based on `archetype.json`
+4. Generate main function based on `archetype.json`
+5. Generate typical context based on `project.json` and `archetype.json`
 7. Get all dependencies for `prepare.go` by using `go get ./...`
-8. Run `prepare.go`
-9. Remove `prepare.go` file
+8. Remove `.typical_install`
 10. Remove all unused dependencies using `go mod tidy`
 
 ## Authors
